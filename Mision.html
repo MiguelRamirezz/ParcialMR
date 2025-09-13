@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Misión</title>
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-bar">
+    <div class="window-controls">
+      <span class="circle circle-1"></span>
+      <span class="circle circle-2"></span>
+      <span class="circle circle-3"></span>
+    </div>
+    <h2 class="title">Gellnoticias</h2>
+  </div>
+  <nav class="navbar navbar-expand-lg bg-light border-top border-bottom px-3" id="secondBar">
+    <div class="container-fluid"> 
+      <a class="nav-link" href="Noticias.html">Noticias</a>
+
+      <button 
+        class="navbar-toggler" 
+        type="button" 
+        data-bs-toggle="collapse" 
+        data-bs-target="#navbarNav" 
+        aria-controls="navbarNav" 
+        aria-expanded="false" 
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse justify-content-between" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="Admin.html">Admin</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="SignUp.html">Sign Up</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              About
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item active" href="Mision.html">Misión</a></li>
+              <li><a class="dropdown-item" href="Vision.html">Visión</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="Equipodetrabajo.html">Equipo de trabajo</a></li>
+            </ul>
+          </li>
+        </ul>
+        <form class="d-flex" role="search" id="searchForm">
+          <input 
+            class="form-control me-2" 
+            type="search" 
+            placeholder="Buscar noticia..." 
+            aria-label="Search"
+          >
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <section class="container my-4">
+    <div class="row align-items-center">
+        <div class="col-md-4 text-center">
+            <div class="d-flex align-items-center justify-content-center">
+                <img src="Imagenes/mision.png" class="img-fluid rounded" alt="Misión de la empresa">
+            </div>
+        </div>
+        
+        <div class="col-md-8">
+            <h3 class="mb-3">Misión</h3>
+            <p>
+                Nuestra misión es empoderar a nuestros lectores con información precisa, oportuna y relevante. 
+                Nos dedicamos a investigar y presentar noticias de forma imparcial y ética, fomentando el pensamiento crítico y facilitando la comprensión de los acontecimientos locales y globales. 
+                Buscamos ser una fuente confiable que va más allá de los titulares, ofreciendo análisis profundo y contexto,
+                para que nuestra audiencia pueda tomar decisiones informadas en su vida diaria.
+            </p>
+            
+            <button class="btn btn-outline-primary" onclick="cambiarTamanoLetra()">
+                Cambiar tamaño de letra
+            </button>
+            <button class="btn btn-outline-secondary" onclick="cambiarColorLetra()">
+                Cambiar color de la letra
+            </button>
+        </div>
+    </div>
+</section>
+  <script src="script.js"></script>
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+  ></script>
+</body>
+</html>

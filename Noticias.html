@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Noticias</title>
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-bar">
+    <div class="window-controls">
+      <span class="circle circle-1"></span>
+      <span class="circle circle-2"></span>
+      <span class="circle circle-3"></span>
+    </div>
+    <h2 class="title">Gellnoticias</h2>
+  </div>
+
+  <nav class="navbar navbar-expand-lg bg-light border-top border-bottom px-3" id="secondBar">
+    <div class="container-fluid">
+      <a class="nav-link" href="Noticias.html">Noticias</a>
+      <button 
+        class="navbar-toggler" 
+        type="button" 
+        data-bs-toggle="collapse" 
+        data-bs-target="#navbarNav" 
+        aria-controls="navbarNav" 
+        aria-expanded="false" 
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse justify-content-between" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="Admin.html">Admin</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="SignUp.html">Sign Up</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a 
+              class="nav-link dropdown-toggle" 
+              href="#" 
+              role="button" 
+              data-bs-toggle="dropdown" 
+              aria-expanded="false"
+            >
+            About
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="Mision.html">Misión</a></li>
+              <li><a class="dropdown-item" href="Vision.html">Visión</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="Equipodetrabajo.html">Equipo de trabajo</a></li>
+            </ul>
+          </li>
+        </ul>
+        
+        <form class="d-flex" role="search" id="searchForm">
+          <input 
+            class="form-control me-2" 
+            type="search" 
+            placeholder="Buscar noticia..." 
+            aria-label="Search"
+          >
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mt-4">
+    <div class="row">
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header bg-light">
+                    <strong>Noticia</strong>
+                </div>
+                <div class="card-body text-center">
+                    <h5 class="card-title"><strong>Semifinales de la Liga de Naciones de Voleibol Femenino (VNL)</strong></h5>
+                    <p class="card-text">Corea del Sur y China se enfrentarán en las semifinales de la Liga de Naciones de Voleibol Femenino se espera gran desempeño por parte china ya que esta temporada ha tenido muy buen trayecto. El partido se jugará en Bangkok, Tailandia.</p>
+                    <img src="Imagenes/voleichina.avif" class="img-fluid noticia-img" alt="Imagen noticia">
+                </div>
+                <div class="card-footer text-center">
+                    <a href="https://www.infobae.com/peru/deportes/2025/09/06/resultados-de-semifinales-del-mundial-femenino-de-voley-2025-estos-son-los-finalistas" class="btn btn-outline-primary">Leer completa</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header bg-light">
+                    <strong>Noticia</strong>
+                </div>
+                <div class="card-body text-center">
+                    <h5 class="card-title"><strong>Fluctuación del dólar en Colombia</strong></h5>
+                    <p class="card-text">La moneda estadounidense ha continuado su tendencia a la baja, llegando a cotizarse por debajo de los 3.900 pesos colombianos. Esta baja se atribuye, en parte, a factores económicos internacionales, como el aumento de las solicitudes de subsidios por desempleo en Estados Unidos.</p>
+                    <img src="Imagenes/dollarpeso.jpeg" class="img-fluid noticia-img" alt="Imagen noticia">
+                </div>
+                <div class="card-footer text-center">
+                    <a href="https://www.eltiempo.com/economia/sector-financiero/dolar-en-colombia-inicia-el-viernes-por-debajo-de-los-3-900-pesos-y-pierde-10-pesos-sobre-la-trm-del-dia-3490084" class="btn btn-outline-primary">Leer completa</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header bg-light">
+                    <strong>Noticia</strong>
+                </div>
+                <div class="card-body text-center">
+                    <h5 class="card-title"><strong>Estreno de la película "Demon Slayer: Kimetsu no Yaiba - El Castillo del Infinito"</strong></h5>
+                    <p class="card-text">La esperada película "Demon Slayer: Kimetsu no Yaiba - El Castillo del Infinito" ha llegado a los cines de varios países, incluyendo Latinoamérica. La película, que marca el inicio del arco final del manga.</p>
+                    <img src="Imagenes/kimetsu.avif" class="img-fluid noticia-img" alt="Imagen noticia">
+                </div>
+                <div class="card-footer text-center">
+                    <a href="https://elcomercio.pe/saltar-intro/noticias/demon-slayer-kimetsu-no-yaiba-arco-del-castillo-infinito-fecha-confirmada-de-estreno-crunchyroll-noticia" class="btn btn-outline-primary">Leer completa</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<section class="container mb-5">
+  <h4 class="text-center fw-bold mb-4">Otras páginas de noticias..</h4>
+  <div class="row">
+    <div class="col-12">
+      <table class="table table-bordered align-middle text-center">
+        <thead class="table-light">
+          <tr>
+            <th>NACIONALES</th>
+            <th>INTERNACIONALES</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            
+            <td>
+              <ul class="list-unstyled text-start m-0 p-0">
+                
+                <li class="mb-3">
+                  <div class="d-flex align-items-center">
+                    <button
+                      class="btn btn-sm btn-outline-secondary me-2"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseBogota"
+                      aria-expanded="false"
+                      aria-controls="collapseBogota"
+                    >
+                      <i class="fas fa-angle-right"></i>
+                    </button>
+                    <strong>Bogotá</strong>
+                  </div>
+                  <div class="collapse mt-2" id="collapseBogota">
+                    <ul class="list-unstyled ms-4">
+                      <li><a href="https://www.eltiempo.com" target="_blank">El Tiempo</a></li>
+                      <br/>
+                      <li><a href="https://www.elespectador.com" target="_blank">El Espectador</a></li>
+                    </ul>
+                  </div>
+                </li>
+                <li>
+                  <div class="d-flex align-items-center">
+                    <button
+                      class="btn btn-sm btn-outline-secondary me-2"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseMexico"
+                      aria-expanded="false"
+                      aria-controls="collapseMexico"
+                    >
+                      <i class="fas fa-angle-right"></i>
+                    </button>
+                    <strong>Neiva</strong>
+                  </div>
+                  <div class="collapse mt-2" id="collapseMexico">
+                    <ul class="list-unstyled ms-4">
+                      <li><a href="https://www.lanacion.com.co" target="_blank">La Nación</a></li>
+                      <br/>
+                      <li><a href="https://diariodelhuila.com" target="_blank">El Diario Del Huila</a></li>
+                    </ul>
+                  </div>
+                </li>
+              </ul>
+            </td>
+            <td>
+              <ul class="list-unstyled text-start m-0 p-0">
+                <li class="mb-3">
+                  <div class="d-flex align-items-center">
+                    <button
+                      class="btn btn-sm btn-outline-secondary me-2"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseEEUU"
+                      aria-expanded="false"
+                      aria-controls="collapseEEUU"
+                    >
+                      <i class="fas fa-angle-right"></i>
+                    </button>
+                    <strong>EE.UU.</strong>
+                  </div>
+                  <div class="collapse mt-2" id="collapseEEUU">
+                    <ul class="list-unstyled ms-4">
+                      <li><a href="https://www.nytimes.com/international/" target="_blank">The New York Times</a></li>
+                      <br/>
+                      <li><a href="https://www.latimes.com" target="_blank">Los Angeles Times</a></li>
+                    </ul>
+                  </div>
+                </li>
+
+            
+                <li>
+                  <div class="d-flex align-items-center">
+                    <button
+                      class="btn btn-sm btn-outline-secondary me-2"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseArgentina"
+                      aria-expanded="false"
+                      aria-controls="collapseArgentina"
+                    >
+                      <i class="fas fa-angle-right"></i>
+                    </button>
+                    <strong>Argentina</strong>
+                  </div>
+                  <div class="collapse mt-2" id="collapseArgentina">
+                    <ul class="list-unstyled ms-4">
+                      <li><a href="https://www.lanacion.com.co" target="_blank">La Nación</a></li>
+                      <br/>
+                      <li><a href="https://www.clarin.com/?srsltid=AfmBOortSO1I5UHg0FErC5T_tuZw2DeWaWKTtDiJIhs3YLeKuC5YBRDd" target="_blank">Clarín</a></li>
+                    </ul>
+                  </div>
+                </li>
+              </ul>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+<script src="script.js"></script>
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+  ></script>
+</body>
+</html>
